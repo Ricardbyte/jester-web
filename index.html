@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>J. Ester | Joyería</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: #0b0b0b;
+  color: #fff;
+}
+
+header {
+  position: fixed;
+  width: 100%;
+  background: rgba(0,0,0,0.85);
+  backdrop-filter: blur(10px);
+  padding: 15px;
+  text-align: center;
+  z-index: 1000;
+}
+
+header h1 {
+  font-family: 'Playfair Display', serif;
+  color: gold;
+  margin: 0;
+}
+
+nav a {
+  color: #ccc;
+  margin: 0 15px;
+  text-decoration: none;
+}
+
+.hero {
+  height: 100vh;
+  background: url("https://images.unsplash.com/photo-1602751584552-8ba73aad10e1") center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero h2 {
+  background: rgba(0,0,0,0.6);
+  padding: 20px;
+  color: gold;
+}
+
+section {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+h2 {
+  color: gold;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #111;
+  padding: 25px;
+  border: 1px solid gold;
+}
+
+.btn {
+  background: gold;
+  color: black;
+  padding: 12px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 10px;
+}
+
+footer {
+  background: #000;
+  padding: 20px;
+  text-align: center;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>J. ESTER</h1>
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#productos">Productos</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<section class="hero" id="inicio">
+  <h2>Elegancia que define tu estilo</h2>
+</section>
+
+<section id="productos">
+  <h2>Productos</h2>
+  <div class="grid">
+    <div class="card">Relojes</div>
+    <div class="card">Anillos</div>
+    <div class="card">Pendientes</div>
+    <div class="card">Pulseras</div>
+  </div>
+</section>
+
+<section id="contacto">
+  <h2>Contacto</h2>
+  <p>📍 Carrer de Sant Cristòfol, 3, Solsona</p>
+
+  <!-- TELÉFONO PROFESIONAL -->
+  <p>📞 <a href="tel:+34973482852" style="color:gold;">973 48 28 52</a></p>
+
+  <!-- BOTÓN DE LLAMADA -->
+  <a class="btn" href="tel:+34973482852">📞 Llamar ahora</a>
+
+  <p>🕒 9:30–13:00 / 16:30–20:00</p>
+</section>
+
+<footer>
+  <p>© 2026 J. Ester Joyería</p>
+</footer>
+
+</body>
+</html>
